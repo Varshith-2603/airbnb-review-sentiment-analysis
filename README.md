@@ -1,1 +1,1 @@
-# Python-Final-Project
+An end-to-end Python data analysis project exploring Airbnb property listings, customer reviews, pricing, ratings, amenities, and review sentiment to uncover hospitality insights.

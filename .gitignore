@@ -219,5 +219,8 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Airbnb datasets are large; keep them local instead of committing them.
+data/
+
 # Streamlit
 .streamlit/secrets.toml
